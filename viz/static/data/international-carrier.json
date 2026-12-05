@@ -2025,9 +2025,9 @@
     "paxTo": 122106.0,
     "paxFrom": 109356.0,
     "paxTotal": 231462.0,
-    "freightTo": 353.89,
+    "freightTo": 353.9,
     "freightFrom": 1194.46,
-    "freightTotal": 1548.35
+    "freightTotal": 1548.3600000000001
   },
   {
     "date": "2024-01-01",
@@ -14185,9 +14185,9 @@
     "paxTo": 73467.0,
     "paxFrom": 61146.0,
     "paxTotal": 134613.0,
-    "freightTo": 840.5500000000001,
+    "freightTo": 840.54,
     "freightFrom": 3306.33,
-    "freightTotal": 4146.88
+    "freightTotal": 4146.87
   },
   {
     "date": "2024-01-01",

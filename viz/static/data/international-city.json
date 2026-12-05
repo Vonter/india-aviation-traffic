@@ -2459,9 +2459,9 @@
     "paxTo": 3195.0,
     "paxFrom": 1440.0,
     "paxTotal": 4635.0,
-    "freightTo": 0.29,
+    "freightTo": 0.3,
     "freightFrom": 0.0,
-    "freightTotal": 0.29
+    "freightTotal": 0.3
   },
   {
     "date": "2016-01-01",
@@ -122909,9 +122909,9 @@
     "paxTo": 74769.0,
     "paxFrom": 68379.0,
     "paxTotal": 143148.0,
-    "freightTo": 106.12,
+    "freightTo": 106.13,
     "freightFrom": 1120.0,
-    "freightTotal": 1226.12
+    "freightTotal": 1226.13
   },
   {
     "date": "2018-07-01",
@@ -123459,9 +123459,9 @@
     "paxTo": 2194.0,
     "paxFrom": 2172.0,
     "paxTotal": 4366.0,
-    "freightTo": 0.2,
+    "freightTo": 0.21,
     "freightFrom": 1.62,
-    "freightTotal": 1.82
+    "freightTotal": 1.83
   },
   {
     "date": "2024-04-01",
@@ -142456,9 +142456,9 @@
     "paxTo": 9866.0,
     "paxFrom": 8514.0,
     "paxTotal": 18380.0,
-    "freightTo": 13.32,
+    "freightTo": 13.33,
     "freightFrom": 102.37,
-    "freightTotal": 115.69
+    "freightTotal": 115.7
   },
   {
     "date": "2018-07-01",
@@ -174631,9 +174631,9 @@
     "paxTo": 28258.0,
     "paxFrom": 28693.0,
     "paxTotal": 56951.0,
-    "freightTo": 13.89,
+    "freightTo": 13.9,
     "freightFrom": 559.64,
-    "freightTotal": 573.53
+    "freightTotal": 573.54
   },
   {
     "date": "2024-04-01",
